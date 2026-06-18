@@ -1,2 +1,2 @@
-# house-floor-planner
-House Floor Planner
+# house-blueprint-generator
+House Blueprint Generator
